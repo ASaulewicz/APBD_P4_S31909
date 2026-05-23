@@ -1,0 +1,6 @@
+@APBD_MP4_S31909_HostAddress = http://localhost:5133
+
+GET {{APBD_MP4_S31909_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
